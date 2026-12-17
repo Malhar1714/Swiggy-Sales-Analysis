@@ -9,7 +9,7 @@ The dashboard brings together key performance indicators, charts, and filters so
 
 ## Dashboard Preview
 
-![Swiggy Sales Analysis Dashboard]()
+![Swiggy Sales Analysis Dashboard](https://github.com/Malhar1714/Swiggy-Sales-Analysis/blob/main/images/dashboard.webp)
 
 ## Project Objectives
 
